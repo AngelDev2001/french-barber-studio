@@ -1,14 +1,19 @@
 'use client';
 
-import {useMemo, useState} from 'react';
-import {IconBrandWhatsapp, IconCalendarPlus, IconCheck, IconUsers,} from '@tabler/icons-react';
-import {BARBERS, SERVICES, STUDIO_INFO, TIME_SLOTS} from '@/lib/barber-data';
-import {Button, buttonVariants} from '@/components/ui/button';
-import {Calendar} from '@/components/ui/calendar';
-import {Input} from '@/components/ui/input';
-import {Label} from '@/components/ui/label';
-import {cn} from '@/lib/utils';
-import {Container} from '@/components/container';
+import { useMemo, useState } from 'react';
+import {
+  IconBrandWhatsapp,
+  IconCalendarPlus,
+  IconCheck,
+  IconUsers,
+} from '@tabler/icons-react';
+import { BARBERS, SERVICES, STUDIO_INFO, TIME_SLOTS } from '@/lib/barber-data';
+import { Button, buttonVariants } from '@/components/ui/button';
+import { Calendar } from '@/components/ui/calendar';
+import { Input } from '@/components/ui/input';
+import { Label } from '@/components/ui/label';
+import { cn } from '@/lib/utils';
+import { Container } from '@/components/container';
 
 export interface BookingWizardProps {
   step: number | 'confirm';

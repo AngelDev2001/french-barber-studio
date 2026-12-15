@@ -5,9 +5,9 @@ import {
   IconBrandWhatsapp,
   IconBrandYoutube,
 } from '@tabler/icons-react';
-import {buttonVariants} from '@/components/ui/button';
-import {cn} from '@/lib/utils';
-import {Container} from '@/components/container';
+import { buttonVariants } from '@/components/ui/button';
+import { cn } from '@/lib/utils';
+import { Container } from '@/components/container';
 
 const QUICK_LINKS = [
   { label: 'Servicios', href: '#servicios' },
@@ -31,12 +31,11 @@ const SOCIAL_LINKS = [
 const WHATSAPP_URL = 'https://wa.me/51987654321';
 
 async function getCurrentYear() {
-  "use cache";
+  'use cache';
   return new Date().getFullYear();
 }
 
 export async function Footer() {
-
   const year = await getCurrentYear();
 
   return (
@@ -104,8 +103,8 @@ export async function Footer() {
             {/* Barra Inferior */}
             <div className="flex flex-wrap items-center justify-between gap-4">
               <span className="text-xs text-outline-shadow">
-                &copy; {year} French Barber Studio. Todos
-                los derechos reservados.
+                &copy; {year} French Barber Studio. Todos los derechos
+                reservados.
               </span>
               <span className="text-xs text-outline-shadow">
                 San Juan de Miraflores · Lima, Perú

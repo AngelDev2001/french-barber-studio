@@ -1,7 +1,7 @@
-import {STUDIO_INFO} from '@/lib/barber-data';
-import {buttonVariants} from '@/components/ui/button';
-import {cn} from '@/lib/utils';
-import {Container} from '@/components/container';
+import { STUDIO_INFO } from '@/lib/barber-data';
+import { buttonVariants } from '@/components/ui/button';
+import { cn } from '@/lib/utils';
+import { Container } from '@/components/container';
 
 export function HeroSection() {
   return (

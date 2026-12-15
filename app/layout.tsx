@@ -1,9 +1,9 @@
-import type {Metadata} from 'next';
-import {Geist_Mono, Inter, Plus_Jakarta_Sans} from 'next/font/google';
+import type { Metadata } from 'next';
+import { Geist_Mono, Inter, Plus_Jakarta_Sans } from 'next/font/google';
 import './globals.css';
-import {Header} from '@/components/header';
-import {Footer} from '@/components/footer';
-import {Toaster} from '@/components/ui/sonner';
+import { Header } from '@/components/header';
+import { Footer } from '@/components/footer';
+import { Toaster } from '@/components/ui/sonner';
 
 const inter = Inter({
   variable: '--font-sans',
@@ -44,10 +44,10 @@ export const metadata: Metadata = {
   publisher: 'French Barber Studio',
   icons: {
     icon: [
-      { url: "/favicon.png" },
-      { url: "/favicon.png", sizes: "32x32", type: "image/png" },
+      { url: '/favicon.png' },
+      { url: '/favicon.png', sizes: '32x32', type: 'image/png' },
     ],
-    apple: "/icons/apple-touch-icon.png",
+    apple: '/icons/apple-touch-icon.png',
   },
   robots: {
     index: true,
